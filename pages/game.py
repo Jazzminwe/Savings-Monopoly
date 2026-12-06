@@ -3,6 +3,7 @@ import streamlit as st
 import json
 import random
 import time
+from config import PROFILES
 
 # -------------------------------------------------
 # Helper functions
@@ -17,16 +18,24 @@ def emoji_bar(value, emoji, max_value=10):
     v = int(max(0, min(max_value, value)))
     return emoji * v + "▫️" * (max_value - v) + f" ({v}/{max_value})"
 
-def draw_weighted_card(cards, round_number, total_rounds):
+def draw_weighted_card(cards, round_number, total_rounds, profile_key=None):
     if "used_card_titles" not in st.session_state:
         st.session_state.used_card_titles = []
 
+    # Cards without a "profiles" field are shown to every profile
+    eligible = [
+        c for c in cards
+        if not c.get("profiles") or profile_key in c["profiles"]
+    ]
+    if not eligible:
+        eligible = list(cards)
+
     used = set(st.session_state.used_card_titles)
-    available = [c for c in cards if c["title"] not in used]
+    available = [c for c in eligible if c["title"] not in used]
 
     if not available:
         st.session_state.used_card_titles = []
-        available = list(cards)
+        available = list(eligible)
 
     progress = round_number / max(1, total_rounds)
 
@@ -50,6 +59,8 @@ def draw_weighted_card(cards, round_number, total_rounds):
 # -------------------------------------------------
 if "player" not in st.session_state or "facilitator_settings" not in st.session_state:
     st.warning("No player data found. Please start from the setup page.")
+    if st.button("🏠 Go to setup"):
+        st.switch_page("app.py")
     st.stop()
 
 p = st.session_state.player
@@ -298,9 +309,10 @@ def end_popup(msg, success=False):
     else:
         st.error(msg)
     if st.button("🔄 Restart Game"):
+        # Wipe everything: player, cards, allocation widgets, decision choice
         for k in list(st.session_state.keys()):
             del st.session_state[k]
-        st.rerun()
+        st.switch_page("app.py")
     st.stop()
 
 
@@ -348,7 +360,7 @@ with left:
 
     if draw and not draw_disabled:
         p["current_card"] = draw_weighted_card(
-            st.session_state.life_cards, p["rounds_played"], tr
+            st.session_state.life_cards, p["rounds_played"], tr, p.get("profile")
         )
         p["choice_made"] = False
         st.session_state.player = p
@@ -418,6 +430,13 @@ with right:
     st.markdown('<div class="section-title">❤️⚡ Wellbeing / Time</div>', unsafe_allow_html=True)
     st.markdown(f"**Wellbeing:** {emoji_bar(p['emotion'], '❤️')}")
     st.markdown(f"**Time:** {emoji_bar(p['time'], '⚡')}")
+
+    prof = PROFILES.get(p.get("profile"))
+    if prof:
+        with st.expander(f"{prof.get('avatar', '👤')} Your profile: {prof['name']}"):
+            st.write(prof["bio"])
+            for item in prof["context"]:
+                st.markdown(f"- {item}")
 
 # -------------------------------------------------
 # Decision Log
