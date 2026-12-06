@@ -2,6 +2,7 @@
 # app.py (Setup)
 # ============================
 import streamlit as st
+from config import SETTINGS
 
 # ----------------------------------------
 # Page config
@@ -10,71 +11,16 @@ st.set_page_config(page_title="Savings Monopoly — Setup", layout="centered")
 st.title("💰 Savings Monopoly — Setup")
 
 # ----------------------------------------
-# Initialize facilitator settings (defaults)
-# Only runs once — never overwrites on every render
+# Load workshop settings from config.py
+# game.py and results.py read these from session_state, so nothing else needs to change.
 # ----------------------------------------
-if "facilitator_settings" not in st.session_state:
-    st.session_state.facilitator_settings = {
-        "goal": 8000,
-        "income": 2000,
-        "rounds": 12,
-        "fixed_costs": 1000,
-        "ef_cap": 3000,
-    }
+st.session_state.facilitator_settings = dict(SETTINGS)
 
-fs = st.session_state.facilitator_settings
-
-# ----------------------------------------
-# Facilitator Setup (sidebar)
-# FIX: Use widget keys so sidebar inputs own their state.
-# Session state is only updated when values actually change,
-# not on every render — prevents the infinite rerun loop.
-# ----------------------------------------
-st.sidebar.header("Facilitator Settings")
-
-if "fs_goal" not in st.session_state:
-    st.session_state["fs_goal"] = fs["goal"]
-if "fs_income" not in st.session_state:
-    st.session_state["fs_income"] = fs["income"]
-if "fs_fixed_costs" not in st.session_state:
-    st.session_state["fs_fixed_costs"] = fs["fixed_costs"]
-if "fs_rounds" not in st.session_state:
-    st.session_state["fs_rounds"] = fs["rounds"]
-if "fs_ef_cap" not in st.session_state:
-    # FIX: don't use `or default_cap` — that silently replaces a valid 0
-    st.session_state["fs_ef_cap"] = fs.get("ef_cap", fs["fixed_costs"] * 3)
-
-st.sidebar.number_input("Savings goal (SAR)",             min_value=0,   step=100, key="fs_goal")
-st.sidebar.number_input("Monthly income (SAR)",           min_value=0,   step=100, key="fs_income")
-st.sidebar.number_input("Fixed monthly costs / NEEDS (SAR)", min_value=0, step=50, key="fs_fixed_costs")
-st.sidebar.number_input("Number of rounds (months)",      min_value=1,   step=1,   key="fs_rounds")
-st.sidebar.number_input("Emergency fund cap (SAR)",       min_value=0,   step=100, key="fs_ef_cap")
-
-# Read current sidebar values
-goal        = st.session_state["fs_goal"]
-income      = st.session_state["fs_income"]
-fixed_costs = st.session_state["fs_fixed_costs"]
-rounds      = st.session_state["fs_rounds"]
-ef_cap      = st.session_state["fs_ef_cap"]
-
-# Sync to facilitator_settings dict (only updates the dict, no rerun triggered)
-st.session_state.facilitator_settings = {
-    "goal": goal,
-    "income": income,
-    "rounds": rounds,
-    "fixed_costs": fixed_costs,
-    "ef_cap": ef_cap,
-}
-
-# ----------------------------------------
-# Sidebar validation warnings
-# ----------------------------------------
-if income <= fixed_costs:
-    st.sidebar.warning("⚠️ Fixed costs equal or exceed income — players will have no budget to allocate.")
-if goal <= 0:
-    st.sidebar.warning("⚠️ Savings goal should be greater than 0.")
-if rounds < 1:
-    st.sidebar.warning("⚠️ Rounds must be at least 1.")
+goal        = SETTINGS["goal"]
+income      = SETTINGS["income"]
+fixed_costs = SETTINGS["fixed_costs"]
+rounds      = SETTINGS["rounds"]
+ef_cap      = SETTINGS["ef_cap"]
 
 # ----------------------------------------
 # Player Creation Form
@@ -86,7 +32,7 @@ available = max(0, income - fixed_costs)
 st.markdown(f"**Available monthly budget:** SAR {available:,}")
 
 if available == 0:
-    st.warning("⚠️ No budget available to allocate. Adjust income or fixed costs in the sidebar.")
+    st.warning("⚠️ No budget available to allocate. Please check config.py.")
 
 with st.form("create_player_form"):
     team = st.text_input("Team Name")
@@ -133,7 +79,7 @@ with st.form("create_player_form"):
             st.error("Please enter a savings goal description.")
             has_error = True
         if available == 0:
-            st.error("Cannot create a player with zero available budget. Adjust settings in the sidebar.")
+            st.error("Cannot create a player with zero available budget. Please check config.py.")
             has_error = True
         if wants + ef + savings != available:
             st.error(
@@ -143,8 +89,7 @@ with st.form("create_player_form"):
             has_error = True
 
         if not has_error:
-            # FIX: Reset all game-related session state so a new game starts clean.
-            # Prevents stale card history or game state carrying over from a previous session.
+            # Reset all game-related session state so a new game starts clean.
             for key in ["used_card_titles", "life_cards"]:
                 if key in st.session_state:
                     del st.session_state[key]
@@ -169,8 +114,6 @@ with st.form("create_player_form"):
 
             st.success(f"✅ Player {name.strip()} created! Redirecting to game…")
 
-            # FIX: Wrap switch_page in try/except — if it fails, show a clear error
-            # instead of an unhandled 500.
             try:
                 st.switch_page("pages/game.py")
             except Exception as e:
