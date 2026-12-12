@@ -3,6 +3,9 @@
 # Edit the values, commit and push to GitHub; Streamlit Cloud redeploys automatically.
 # NOTE: all numbers and texts below are placeholders to tune after playtesting.
 
+# Every Nth month the player recovers 1 time (a quieter month). Set to 0 to switch off.
+TIME_RECOVERY_EVERY = 3
+
 PROFILES = {
     "student": {
         "label": "University Student",
@@ -12,10 +15,11 @@ PROFILES = {
         "image": "assets/student.png",   # optional; falls back to the avatar emoji
         "bio": (
             "Layla is in her third year at university in Riyadh. She lives with her "
-            "family, gets a monthly stipend and earns a little extra from tutoring."
+            "family, gets a monthly stipend plus an allowance from her parents and "
+            "earns a little extra from tutoring."
         ),
         "context": [
-            "Income: stipend plus occasional tutoring",
+            "Income: university stipend, family allowance and occasional tutoring",
             "Main costs: transport, phone, food on campus",
             "Graduation is in two years; a first salary is on the horizon",
             "Saving for: a laptop upgrade and a graduation trip",

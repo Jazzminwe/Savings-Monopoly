@@ -3,7 +3,7 @@ import streamlit as st
 import json
 import random
 import time
-from config import PROFILES
+from config import PROFILES, TIME_RECOVERY_EVERY
 
 # -------------------------------------------------
 # Helper functions
@@ -417,19 +417,32 @@ with left:
                 p["emotion"]       = new_state["emotion"]
 
                 p["rounds_played"] += 1
+
+                # Quiet-month recovery: every Nth month the player catches their breath
+                recovered = False
+                if TIME_RECOVERY_EVERY and p["rounds_played"] % TIME_RECOVERY_EVERY == 0:
+                    p["time"] = min(10, p["time"] + 1)
+                    recovered = True
+
                 p["decision_log"].append(f"{card['title']} — {selected['label']}")
                 p["choice_made"]  = True
                 p["current_card"] = None
 
                 st.session_state.player = p
-                st.success("✅ Decision saved! Next round starting...")
-                time.sleep(0.4)
+                if recovered:
+                    st.success("✅ Decision saved! A quieter month: you recover +1 time ⚡")
+                    time.sleep(0.9)
+                else:
+                    st.success("✅ Decision saved! Next round starting...")
+                    time.sleep(0.4)
                 st.rerun()
 
 with right:
     st.markdown('<div class="section-title">❤️⚡ Wellbeing / Time</div>', unsafe_allow_html=True)
     st.markdown(f"**Wellbeing:** {emoji_bar(p['emotion'], '❤️')}")
     st.markdown(f"**Time:** {emoji_bar(p['time'], '⚡')}")
+    if TIME_RECOVERY_EVERY:
+        st.caption(f"⚡ You recover +1 time every {TIME_RECOVERY_EVERY} months.")
 
     prof = PROFILES.get(p.get("profile"))
     if prof:

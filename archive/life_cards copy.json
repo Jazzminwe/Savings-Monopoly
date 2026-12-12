@@ -1,0 +1,3148 @@
+[
+  {
+    "title": "Side Hustle Opportunity",
+    "description": "A contact asks if you would like to sell handmade crafts at a local market.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Set up a full stall",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 100,
+        "wellbeing": 1,
+        "time": -2
+      },
+      {
+        "label": "Sell a few items casually",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 50,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Pass on the opportunity",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Unexpected Refund",
+    "description": "A company refunds an overcharge you had completely forgotten about.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Put it all into savings",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Split between savings and a treat",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Spend it all on yourself",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Investment Pays Off",
+    "description": "A small investment you made a while ago has risen in value.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Sell and pocket the profit",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Sell half, keep half invested",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Reinvest it all and let it keep growing",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Sold Things Online",
+    "description": "You declutter and sell old furniture and gadgets online.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Add the earnings to savings",
+        "savings_delta": 250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Put it in your wants fund",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 250,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Donate the proceeds to charity",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Prize Draw Win",
+    "description": "You win a cash prize in a mall prize draw.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Save the full prize",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Celebrate with family",
+        "savings_delta": 50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Add it to your emergency fund",
+        "savings_delta": 0,
+        "ef_delta": 300,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Referral Bonus",
+    "description": "A friend signs up to a service through your referral link and you get a bonus.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Put it straight into savings",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Split it with your friend",
+        "savings_delta": 75,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Treat yourself to a nice meal",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Subscription Audit",
+    "description": "You review your monthly subscriptions and find several you forgot about.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Cancel all the unused ones",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Keep a couple you enjoy",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": -50,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Keep everything as it is",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Unexpected Inheritance",
+    "description": "A distant relative leaves you a modest inheritance.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Invest it for the long term",
+        "savings_delta": 1000,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Split it between savings and emergency fund",
+        "savings_delta": 500,
+        "ef_delta": 500,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Perform Umrah in their memory",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Community Volunteer Project",
+    "description": "Your neighbourhood is organising a weekend clean-up project.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Volunteer your time fully",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Donate money instead",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Skip this one",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Mentorship Offer",
+    "description": "An experienced professional in your field offers to mentor you.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Accept enthusiastically",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Accept with limited commitment",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Decline because of time constraints",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Freelance Project Windfall",
+    "description": "A client loves your work and pays a large bonus on top of your agreed fee.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Save it all",
+        "savings_delta": 700,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Split between savings and a reward",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Invest in tools to grow your freelance work",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Gift from Family",
+    "description": "A relative gives you an unexpected cash gift for a personal milestone.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Put it all in savings",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Split between savings and a small treat",
+        "savings_delta": 250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Use it for something meaningful",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Savings Profit Payout",
+    "description": "Your savings deposit pays out a higher-than-expected annual profit return.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Add it back into savings so it keeps compounding",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Move it to your emergency fund",
+        "savings_delta": 0,
+        "ef_delta": 150,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Spend it on a hobby",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Training Grant",
+    "description": "You receive a training grant to fund your skills development.",
+    "type": "positive",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Use the grant fully for training",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -2
+      },
+      {
+        "label": "Take part of the training and save the rest",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Skip the training and save the funds",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Gym Membership Deal",
+    "description": "A local gym is offering a discounted annual membership.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy the annual plan",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Try a monthly plan first",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": -50,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Stick to free workouts",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "New Online Course",
+    "description": "You find a highly rated online course that could boost your skills.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Enroll and invest in yourself",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -2
+      },
+      {
+        "label": "Find a free alternative",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Skip it for now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Eating Out Habit",
+    "description": "You notice you have been ordering food delivery almost every night.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Start meal prepping",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Limit delivery to weekends only",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": -50,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Keep your current habit",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -200,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Concert Tickets on Sale",
+    "description": "Your favourite artist announces a show during Riyadh Season.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy premium seats",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": -250,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Buy standard tickets",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -150,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Watch the livestream for free",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Coffee Shop Habit",
+    "description": "You realise you buy an expensive coffee every single morning.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Make coffee at home",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Cut down to twice a week",
+        "savings_delta": 75,
+        "ef_delta": 0,
+        "wants_delta": -30,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Keep the daily ritual",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": -150,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Second-Hand Shopping",
+    "description": "You need new clothes for the season.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Shop second-hand",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Buy from a mid-range store",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -200,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Go luxury shopping",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -400,
+        "wellbeing": 2,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Friend Asks to Borrow Money",
+    "description": "A friend asks you for a personal loan to cover their bills.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Lend the full amount",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Lend a smaller amount",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Politely decline",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Travel Opportunity",
+    "description": "A great deal appears for a short trip abroad.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Book the trip fully",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": -200,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Do a cheaper local trip instead",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Stay home and save",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "New Baby in the Family",
+    "description": "A sibling has a baby and you want to contribute meaningfully.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy a generous gift",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Give a thoughtful but modest gift",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Offer your time instead of money",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Hot Investment Tip",
+    "description": "A friend urges you to put money into a 'sure thing' that promises quick returns.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Invest a large amount",
+        "savings_delta": -500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Invest a small amount you can afford to lose",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Research it first and decide later",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Burnout Warning Signs",
+    "description": "You have been exhausted for weeks and a friend suggests taking a proper rest day.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Take the day off and rest",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 1
+      },
+      {
+        "label": "Book a short wellness getaway",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 3,
+        "time": 0
+      },
+      {
+        "label": "Push through and keep going",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -3,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Bulk Buy Opportunity",
+    "description": "A hypermarket promotion offers big discounts if you buy in bulk.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy essentials in bulk",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Buy only what you need now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Go overboard on non-essentials",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -300,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Friend Moving Away",
+    "description": "Your best friend is moving to another city and wants a going-away party.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Throw them a big send-off",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Plan a small, intimate dinner",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": -50,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Say goodbye privately instead",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Wedding in Another City",
+    "description": "A close friend invites you to their wedding in another city.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Attend with travel and a generous gift",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Send a gift and join by video call",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Decline because of your budget",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "New Phone Plan",
+    "description": "Your mobile line is up for renewal and the main Saudi carriers are all sending you offers.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Switch to a cheaper SIM-only plan",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Upgrade to a bigger data plan",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Keep your current plan",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Impulse Booking",
+    "description": "You spot a flash sale on a weekend getaway and feel tempted to book on the spot.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Book it immediately",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Sleep on it and decide tomorrow",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Ignore it and stick to your budget",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Eid Season",
+    "description": "Eid is coming: new outfits, gifts for the family and Eidiya for the kids.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy outfits and generous gifts for everyone",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": -200,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Keep it thoughtful and within budget",
+        "savings_delta": -60,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Keep it simple: cards and time together",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Ramadan Iftar Gathering",
+    "description": "You are asked to host an iftar gathering for friends and family.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Host a big iftar spread",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": -150,
+        "wellbeing": 3,
+        "time": -2
+      },
+      {
+        "label": "Host a simple potluck iftar",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Join other people's iftars instead",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "White Friday Sale",
+    "description": "The White Friday sales are on and your cart is full of discounted items.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Grab everything, it is such a good deal",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -300,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Buy only the items already on your list",
+        "savings_delta": 50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Skip the sale entirely",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Umrah Trip",
+    "description": "A group from your family is planning an Umrah trip and invites you to join.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Join the trip",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 3,
+        "time": -2
+      },
+      {
+        "label": "Join a shorter, budget-friendly group",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Postpone it and start setting money aside",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Laptop Stops Working",
+    "description": "Your laptop gives up just before an important deadline.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy a refurbished replacement",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund for a new laptop",
+        "savings_delta": 0,
+        "ef_delta": -500,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Borrow a friend's laptop",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Phone Screen Cracked",
+    "description": "You drop your phone and the screen shatters.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Repair it at a local shop",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -150,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Live with the cracked screen",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Lost Wallet",
+    "description": "You lose your wallet with some cash in it and need to replace your cards.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Report and replace everything promptly",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund to cover the losses",
+        "savings_delta": 0,
+        "ef_delta": -100,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Manage with cash and delay replacing the cards",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Broken Glasses",
+    "description": "Your glasses break and you need a new pair urgently.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Get a quality replacement immediately",
+        "savings_delta": -250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund for the replacement",
+        "savings_delta": 0,
+        "ef_delta": -250,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Wear your old spare pair for now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Missed a Bill Payment",
+    "description": "You forgot to pay a bill and now face a late fee and a lower credit score.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay now and set up auto-pay",
+        "savings_delta": -120,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund to cover it",
+        "savings_delta": 0,
+        "ef_delta": -120,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Call and ask for a fee waiver",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Overdue Dental Work",
+    "description": "You have been putting off a dental appointment, but the pain gets worse.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Go private for quick treatment",
+        "savings_delta": 0,
+        "ef_delta": -500,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Pay for a mid-priced clinic from savings",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Wait for a free public appointment and put up with the pain",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Scam / Fraud Loss",
+    "description": "You fall for a fake bank text and lose a significant amount of money.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Freeze your cards and report it, hoping for a refund",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Absorb the loss from savings and move on",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Use the emergency fund and file a formal claim",
+        "savings_delta": 0,
+        "ef_delta": -400,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Freelance Client Dispute",
+    "description": "A client refuses to pay you for completed freelance work.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Take legal action",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -2
+      },
+      {
+        "label": "Negotiate and settle for partial payment",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Write it off as a loss",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -2,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Pet Emergency",
+    "description": "Your pet needs urgent veterinary care after an accident.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay for the full treatment from the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -600,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Choose essential treatment only",
+        "savings_delta": -200,
+        "ef_delta": -200,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Take them to a low-cost charity clinic",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Parent Needs Medical Help",
+    "description": "One of your parents needs an urgent medical procedure and some financial support.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Cover the full costs from emergency fund and savings",
+        "savings_delta": -400,
+        "ef_delta": -600,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Contribute partially and seek other support",
+        "savings_delta": -200,
+        "ef_delta": -300,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Rely on public healthcare options",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Salary Raise",
+    "description": "Your annual review ends with a pay raise.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Redirect the raise to savings",
+        "savings_delta": 900,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Upgrade your lifestyle a little",
+        "savings_delta": 500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Boost your emergency fund",
+        "savings_delta": 0,
+        "ef_delta": 900,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Job Promotion Offer",
+    "description": "You are offered a promotion with more pay but much more responsibility.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Accept the promotion",
+        "savings_delta": 1200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -2
+      },
+      {
+        "label": "Negotiate better conditions",
+        "savings_delta": 800,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Decline and stay comfortable",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Annual Leave Decision",
+    "description": "You have unused annual leave to use before the year ends.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Take a week off to rest",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": 2
+      },
+      {
+        "label": "Use it for a short trip",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": -300,
+        "wellbeing": 3,
+        "time": 1
+      },
+      {
+        "label": "Cash out the unused days",
+        "savings_delta": 700,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Secondment Opportunity",
+    "description": "Your company offers you a paid secondment to another department, with a stipend.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Accept and save the stipend",
+        "savings_delta": 1000,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Accept and enjoy the extra income",
+        "savings_delta": 500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Decline to stay comfortable",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Annual Bonus",
+    "description": "Your company pays out its annual performance bonus.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Save most of it",
+        "savings_delta": 1800,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Split it between savings, emergency fund and a treat",
+        "savings_delta": 800,
+        "ef_delta": 800,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Treat the whole family to a trip",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Weekend Consulting Gig",
+    "description": "A former colleague offers you paid consulting work on weekends.",
+    "type": "positive",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Take on a full project",
+        "savings_delta": 1200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -2
+      },
+      {
+        "label": "Take a small one-off task",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Decline and keep your weekends",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Moving Closer to Work",
+    "description": "You could move to an apartment closer to work: a shorter commute, but higher rent.",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Move to the new apartment",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 1
+      },
+      {
+        "label": "Stay put and keep commuting",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Look for a compromise location",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -200,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Professional Networking Event",
+    "description": "A paid industry networking dinner could open career doors.",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Attend and make the most of it",
+        "savings_delta": -350,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Research the guests first, then attend",
+        "savings_delta": -350,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Skip it this time",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Car Insurance Renewal",
+    "description": "Your car insurance is up for renewal at a higher price.",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Renew without shopping around",
+        "savings_delta": -600,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Compare quotes and switch provider",
+        "savings_delta": -350,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Park the car and use ride-hailing while you decide",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Family Support Request",
+    "description": "A younger sibling needs help paying for university costs.",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Cover the full amount",
+        "savings_delta": -1000,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Contribute part and share the rest with relatives",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Help with applications and study plans instead",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Certification Course",
+    "description": "A professional certification in your field could lead to a higher salary.",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Enroll in the full prep course",
+        "savings_delta": -600,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Study on your own with free materials",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Ask your employer to sponsor it",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Car Breaks Down",
+    "description": "Your car stops working on the way to work.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay for the repair from the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -1000,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Pay for the repair from savings",
+        "savings_delta": -1000,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Use ride-hailing and carpooling for now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Traffic Fine",
+    "description": "You receive an unexpected traffic fine in the mail.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay it immediately",
+        "savings_delta": -400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Appeal the fine formally",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Pay late and incur extra charges",
+        "savings_delta": -550,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Summer Electricity Bill",
+    "description": "Your electricity bill is unexpectedly high after weeks of heavy air-conditioning.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay from the emergency fund and cut back usage",
+        "savings_delta": 100,
+        "ef_delta": -400,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Pay from savings and investigate the cause",
+        "savings_delta": -500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Delay paying until next month",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Grocery Price Rise",
+    "description": "Your usual grocery shop costs noticeably more this month.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Absorb the cost and keep your habits",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Switch to budget brands",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Meal plan more carefully",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Water Pipe Burst",
+    "description": "A pipe bursts in your bathroom and causes minor flooding.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Hire a plumber urgently and use the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -500,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Try a DIY fix first",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Report it to the landlord and wait",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Overcharged by a Tradesman",
+    "description": "A tradesman charges more than the agreed quote for work done.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Dispute and negotiate",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Pay in full to avoid conflict",
+        "savings_delta": -500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Escalate with a formal complaint",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Major Car Repair",
+    "description": "Your mechanic says your engine needs serious work.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Fix it using the emergency fund and savings",
+        "savings_delta": -1000,
+        "ef_delta": -1500,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Sell the car and use ride-hailing",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Take a small personal loan",
+        "savings_delta": -200,
+        "ef_delta": 0,
+        "wants_delta": -400,
+        "wellbeing": -1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Job Loss",
+    "description": "Your company announces layoffs and your role is cut, with an end-of-service payout.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Live on the emergency fund and payout while job hunting",
+        "savings_delta": 500,
+        "ef_delta": -1500,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -2
+      },
+      {
+        "label": "Take the first job that comes along",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Freelance while you look for permanent work",
+        "savings_delta": 250,
+        "ef_delta": -800,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Rental Dispute",
+    "description": "A misunderstanding with your landlord turns into a formal dispute.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Hire a lawyer",
+        "savings_delta": -800,
+        "ef_delta": -400,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -2
+      },
+      {
+        "label": "Use the official rental dispute service",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Settle out of court",
+        "savings_delta": -500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Major Appliance Failure",
+    "description": "Your fridge and oven both break down in the same week.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Replace both using the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -1500,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Replace one now and one later",
+        "savings_delta": -600,
+        "ef_delta": -600,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Borrow appliances from family for now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Hospital Stay",
+    "description": "An unexpected hospital stay leaves you with bills your insurance does not cover.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay from the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -1500,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Pay from savings",
+        "savings_delta": -1500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Appeal to your insurer to cover more",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Guarantor Trouble",
+    "description": "A cousin whose loan you guaranteed stops repaying, and the bank contacts you.",
+    "type": "negative_type_2",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Repay from savings and talk to your cousin",
+        "savings_delta": -1500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Cover it with the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -1500,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Work out a restructured plan with the bank and your cousin",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Merit Stipend",
+    "description": "Your university awards you a merit stipend for your grades.",
+    "type": "positive",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Save it all",
+        "savings_delta": 400,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Split between savings and a treat",
+        "savings_delta": 200,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Put it toward your emergency fund",
+        "savings_delta": 0,
+        "ef_delta": 400,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Tutoring Client",
+    "description": "A neighbour asks you to tutor their child for a month.",
+    "type": "positive",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Take it on with regular sessions",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Tutor once a week only",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Decline to focus on your studies",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Student Discount",
+    "description": "You discover a student discount that cuts the price of things you buy anyway.",
+    "type": "positive",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Sign up and use it everywhere",
+        "savings_delta": 100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Use it only for big purchases",
+        "savings_delta": 50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Skip the paperwork",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Internship Offer",
+    "description": "A company offers you a paid summer internship.",
+    "type": "positive",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Accept the full-time internship",
+        "savings_delta": 600,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      },
+      {
+        "label": "Accept it part-time alongside your studies",
+        "savings_delta": 300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Decline to rest and recharge",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Textbook Costs",
+    "description": "Your new semester needs expensive textbooks.",
+    "type": "neutral",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Buy everything new",
+        "savings_delta": -250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Buy second-hand and share with a friend",
+        "savings_delta": -80,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the library and borrow from friends",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Society Trip",
+    "description": "Your student society organises a weekend trip to the mountains.",
+    "type": "neutral",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Join the whole trip",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Join for one day only",
+        "savings_delta": -60,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Skip it and catch up on studies",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Study Cafe Habit",
+    "description": "Your study group meets at an expensive cafe every week.",
+    "type": "neutral",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Keep going every week",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -120,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Go every second week",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -60,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Switch to the library",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Project Costs",
+    "description": "Your group project needs printing, materials and a poster.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Pay for everything yourself",
+        "savings_delta": -80,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Split the costs with the group",
+        "savings_delta": -30,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Go digital-only and skip the printing",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Missed Ride to Campus",
+    "description": "Your usual ride to campus falls through on exam day.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Order a ride-hailing car",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Ask a friend for a lift",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Take the next bus and arrive late",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Late Registration Fee",
+    "description": "You miss the course registration deadline and a late fee applies.",
+    "type": "negative_type_1",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Pay the fee from savings",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -100,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Ask for a waiver and explain",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Stipend Delayed",
+    "description": "Your monthly stipend is delayed by two months.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Cover the gap from your emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -500,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Cut back hard and rely on family meals",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 0
+      },
+      {
+        "label": "Take extra tutoring hours",
+        "savings_delta": 150,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Required Summer Course",
+    "description": "A required summer course is not covered and you have to pay for it.",
+    "type": "negative_type_2",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Pay in full from savings",
+        "savings_delta": -500,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Use the emergency fund",
+        "savings_delta": 0,
+        "ef_delta": -500,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Apply for a fee waiver",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Souq Treasure",
+    "description": "While wandering an old souq, you spot a beautiful antique lamp. It is not cheap, and you do not really need it.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy it right away",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -300,
+        "wellbeing": 3,
+        "time": 0
+      },
+      {
+        "label": "Haggle hard and buy it for less",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -180,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Take a photo and walk away",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Coffee Meetup: Who Pays?",
+    "description": "You and your friends meet for coffee in the afternoon. When the bill arrives, three people reach for it at once.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Insist on paying for everyone",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -100,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Split the bill evenly",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -40,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Let a friend cover it and promise to get the next round",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Kashta Weekend",
+    "description": "Friends are planning a kashta, a desert camping weekend with a bonfire and a big spread. Everyone is asked to chip in.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Join with a full new setup: tent, chairs and food",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -250,
+        "wellbeing": 3,
+        "time": -2
+      },
+      {
+        "label": "Join and borrow gear from friends",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -60,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Stay home this time",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Unexpected Guests",
+    "description": "Relatives drop in unannounced and you want to offer proper Saudi hospitality.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Order a big spread from a restaurant",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": -150,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Cook a proper meal at home",
+        "savings_delta": -40,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -2
+      },
+      {
+        "label": "Serve Arabic coffee, dates and sweets from your pantry",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Summer Escape",
+    "description": "Riyadh is scorching and your friends are heading to a cooler mountain town for the weekend.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Join with flights and a nice hotel",
+        "savings_delta": -250,
+        "ef_delta": 0,
+        "wants_delta": -150,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Drive together and split a rental",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -2
+      },
+      {
+        "label": "Stay home and enjoy the air conditioning",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": 1
+      }
+    ]
+  },
+  {
+    "title": "Gold Sale",
+    "description": "Gold prices dip and a jeweller is running a sale. Do you buy gold as savings, as a treat, or not at all?",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Buy a small gold bar to hold as savings",
+        "savings_delta": -30,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      },
+      {
+        "label": "Buy a designer piece (you pay extra for the craftsmanship)",
+        "savings_delta": -250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 3,
+        "time": 0
+      },
+      {
+        "label": "Skip it and keep your cash",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Sadaqah Jariyah Drive",
+    "description": "Friends are pooling money for a lasting charity project, such as building a water well. Everyone is asked to contribute.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Give generously",
+        "savings_delta": -100,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Give a smaller amount",
+        "savings_delta": -30,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Help spread the word instead",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Riyadh Season Day Out",
+    "description": "A Riyadh Season zone is calling: entry tickets, games and food stalls. Friends want to go all in.",
+    "type": "neutral",
+    "profiles": [
+      "student",
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Full-day pass with rides and food",
+        "savings_delta": -120,
+        "ef_delta": 0,
+        "wants_delta": -180,
+        "wellbeing": 3,
+        "time": -2
+      },
+      {
+        "label": "Entry only, and bring your own snacks",
+        "savings_delta": -50,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Skip it and watch the highlights online",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Cousin Sarah's Wedding",
+    "description": "Your cousin Sarah's wedding is coming up and the whole family will be there. A little family rivalry is always in the air: do you buy a new dress or rewear one?",
+    "type": "neutral",
+    "profiles": [
+      "student"
+    ],
+    "options": [
+      {
+        "label": "Buy a brand-new designer dress",
+        "savings_delta": -150,
+        "ef_delta": 0,
+        "wants_delta": -250,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Rent a dress for the night",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": -80,
+        "wellbeing": 2,
+        "time": -1
+      },
+      {
+        "label": "Restyle a dress you already own",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Cousin Faisal's Wedding",
+    "description": "Your cousin Faisal's wedding is coming up and the whole family will be there. Do you buy something new to stand out, or wear what you own?",
+    "type": "neutral",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Order a new tailored thobe and bisht",
+        "savings_delta": -600,
+        "ef_delta": 0,
+        "wants_delta": -300,
+        "wellbeing": 3,
+        "time": -1
+      },
+      {
+        "label": "Buy a ready-made thobe from the mall",
+        "savings_delta": -250,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 2,
+        "time": 0
+      },
+      {
+        "label": "Wear your best thobe from last Eid",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      }
+    ]
+  },
+  {
+    "title": "Sandstorm Damage",
+    "description": "A heavy sandstorm hits the city. Your car needs a deep clean and the windscreen has a crack.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay for a full detail and a new windscreen",
+        "savings_delta": -700,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Use the emergency fund for the windscreen only",
+        "savings_delta": 0,
+        "ef_delta": -400,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": 0
+      },
+      {
+        "label": "Rinse it yourself and live with the crack for now",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  },
+  {
+    "title": "Air Conditioner Breakdown",
+    "description": "Your air conditioner dies in the middle of summer.",
+    "type": "negative_type_1",
+    "profiles": [
+      "professional"
+    ],
+    "options": [
+      {
+        "label": "Pay a premium for an emergency repair",
+        "savings_delta": 0,
+        "ef_delta": -700,
+        "wants_delta": 0,
+        "wellbeing": 1,
+        "time": 0
+      },
+      {
+        "label": "Buy a portable cooler and wait for a cheaper technician",
+        "savings_delta": -300,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": 0,
+        "time": -1
+      },
+      {
+        "label": "Stay with your parents for a few nights",
+        "savings_delta": 0,
+        "ef_delta": 0,
+        "wants_delta": 0,
+        "wellbeing": -1,
+        "time": -1
+      }
+    ]
+  }
+]
